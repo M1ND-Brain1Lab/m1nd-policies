@@ -1,0 +1,134 @@
+# Privacy policy brief
+
+The facts the privacy policy (`datenschutzerklaerung.de.html` and
+`datenschutzerklaerung.en.html`) has to cover, for whoever writes its text:
+a generator such as Datenschutz-Generator.de, or a lawyer. It holds facts
+and open decisions only, no legal text. The section numbers are the
+policy's. Each section's `<!-- Cover: … -->` note in the pages sums up the
+same points.
+
+Last checked against the product: 2026-11-30.
+
+## Who is involved
+
+| Part | What it is | Who uses it |
+|---|---|---|
+| The M1ND app | iOS and Android app for mental training in football | Players, including minors in youth teams |
+| The panel | Web panel for clubs | Club admins and psychologists |
+| The website | `brain1lab.com/m1nd`, with a waiting-list form | Anyone interested: players, parents, coaches, club staff, psychologists |
+
+## 2. What data is processed
+
+### The app
+
+- **Account:** email and password, or Sign in with Apple or Google. Apple
+  may give a private relay address instead of the real email. The account is
+  there so the player's data comes back on a new phone.
+- **Anonymous ID** (`ID-XXX-XXX`) and the **club** the player joined, with the
+  club's code, QR code or link. The club sees only the anonymous ID, never
+  the name, email or Apple / Google identity.
+- **Synced data**, one copy per account, readable only by that account:
+  journal, check-ins (energy readings), routines, personal plan, game cards,
+  Mental Movie and calm place. This includes **health-related data**
+  (Art. 9 GDPR). It is not encrypted by the app beyond the transport and the
+  database's own encryption.
+- **Audit log:** which account action happened and when (for example joining
+  a club or deleting the account), without content. It also backs the rate
+  limits.
+- **Report by email:** the player can send their own report to an address
+  they type. It passes through and is not stored. Not live yet: it needs the
+  email provider.
+- **Not collected:** no analytics, no advertising, no crash reporting, no
+  device ID, no location.
+
+### The panel
+
+- **Staff accounts:** email, password, role (super admin, solo psychologist,
+  organization admin, organization psychologist) and organization.
+
+### The website waiting list (live since 2026-11-30)
+
+The "Sign up" buttons on `brain1lab.com/m1nd` open a form:
+
+| Field | Required |
+|---|---|
+| Email | Yes |
+| Role: player, parent, coach, club staff, psychologist or other | Yes |
+| Name | No |
+| Club or team | No |
+| Consent box, unticked by default | Yes |
+
+Saved with each sign-up: which button was used (`nav`, `hero`, `teams`), the
+consent wording's version and the time of consent. Signing up again with the
+same email updates the entry. A hidden field filters out bots. The sign-up
+itself stores no IP address; Vercel and Supabase keep their usual request
+logs.
+
+The consent line, version `2026-11-30`, word for word:
+
+> Email me about M1ND. I can unsubscribe at any time. See the privacy policy.
+
+"privacy policy" links to `datenschutzerklaerung.en.html`. The form is in
+English only, so it links to the English page, although the German one is
+binding.
+
+## 3. Purposes and legal bases
+
+The lawyer chooses each legal basis. Purposes:
+
+- **App and panel:** providing the service the user signs up for.
+- **Synced data:** bringing the player's data back on a new phone. Includes
+  health-related data.
+- **Waiting list:** emailing people about M1ND's launch and answering clubs
+  that ask for information. Based on the consent box.
+- **Audit log and rate limits:** protecting the service against misuse.
+
+## 4. Processors
+
+| Processor | For | Where |
+|---|---|---|
+| Supabase | Database, sign-in and server functions: accounts, synced data, staff, audit log, waiting list | Ireland, EU (`eu-west-1`) |
+| Vercel | `brain1lab.com` and its sign-up route, the feedback endpoint, the panel | US company |
+| Apple | Sign in with Apple, App Store | US company |
+| Google | Google sign-in, Google Play | US company |
+| Email provider | Reports, license-expiry mails, waiting-list emails | Not chosen yet; named before any email is sent |
+
+## 5. International transfers
+
+- Users in **India** (a launch country); China later.
+- Vercel, Apple and Google are US companies.
+
+## 6. Retention
+
+- **App data:** while the account exists; deleted with the account.
+- **Waiting list:** until the person unsubscribes or asks to be removed.
+  **Open:** whether entries are also deleted after a fixed time (for example
+  12 months after launch).
+
+## 7. Your rights
+
+- **App:** the account can be deleted in the app, which deletes its data.
+- **Waiting list:** there are no emails yet, so there is no unsubscribe link
+  yet. Until there is, removal is by writing to the contact email
+  (`{{CONTACT_EMAIL}}`); the entry is then deleted.
+
+## 8. Minors
+
+- Players include minors (youth teams). How parental consent is collected
+  for the app is **pending** (Q12, with Jan and a lawyer).
+- **Open:** whether the waiting list asks for an age of 16 or more, or
+  points under-16s to a parent. Today it asks no age; "parent" is one of the
+  roles.
+
+## Open decisions
+
+1. Waiting-list retention: a fixed end date or not.
+2. Age on the waiting list: ask for 16+ or not.
+3. The email provider: needed before any waiting-list email, together with a
+   confirmation email (double opt-in) and an unsubscribe link.
+4. Parental consent in the app (Q12).
+5. The facts still marked `{{…}}`: the legal entity, address, register and
+   contact email.
+
+When a decision is made or the product changes, update this brief and the
+`Cover` notes in both languages in the same commit.
