@@ -3,9 +3,10 @@
 The facts the privacy policy (`datenschutzerklaerung.de.html` and
 `datenschutzerklaerung.en.html`) has to cover, for whoever writes its text:
 a generator such as Datenschutz-Generator.de, or a lawyer. It holds facts
-and open decisions only, no legal text. The section numbers are the
-policy's. Each section's `<!-- Cover: … -->` note in the pages sums up the
-same points.
+and open decisions only, no legal text. Each heading below names the policy
+sections it feeds. The policy is a draft written by Claude (2026-12-02); its
+`<!-- For review: … -->` notes (`Zur Prüfung` in German) mark what the lawyer
+must check, and `{{OPEN: …}}` (`{{OFFEN: …}}`) marks the open decisions below.
 
 Last checked against the product: 2026-12-02.
 
@@ -17,7 +18,7 @@ Last checked against the product: 2026-12-02.
 | The panel | Web panel for clubs | Club admins and psychologists |
 | The website | `brain1lab.com/m1nd`, with a waiting-list form | Anyone interested: players, parents, coaches, club staff, psychologists |
 
-## 2. What data is processed
+## What data is processed (Overview of processing, Recipients, the app, panel and waiting-list sections)
 
 ### The app
 
@@ -114,7 +115,7 @@ The consent line, version `2026-11-30`, word for word:
 English only, so it links to the English page, although the German one is
 binding.
 
-## 3. Purposes and legal bases
+## Purposes and legal bases (Relevant legal bases)
 
 The lawyer chooses each legal basis. Purposes:
 
@@ -130,7 +131,7 @@ The lawyer chooses each legal basis. Purposes:
   that ask for information. Based on the consent box.
 - **Audit log and rate limits:** protecting the service against misuse.
 
-## 4. Processors
+## Processors (Service providers, Providing the websites)
 
 | Processor | For | Where |
 |---|---|---|
@@ -138,14 +139,15 @@ The lawyer chooses each legal basis. Purposes:
 | Vercel | `brain1lab.com` and its sign-up route, the feedback endpoint, the panel | US company |
 | Apple | Sign in with Apple, App Store | US company |
 | Google | Google sign-in, Google Play | US company |
+| GitHub | GitHub Pages, which hosts the policy pages | US company |
 | Email provider | Reports, license-expiry mails, waiting-list emails | Not chosen yet; named before any email is sent |
 
-## 5. International transfers
+## International transfers (International data transfers)
 
 - Users in **India** (a launch country); China later.
 - Vercel, Apple and Google are US companies.
 
-## 6. Retention
+## Retention (Storage and deletion)
 
 - **App data:** while the account exists; deleted with the account.
 - **Shared training:** until the player turns sharing off, which deletes
@@ -158,8 +160,9 @@ The lawyer chooses each legal basis. Purposes:
 - **Waiting list:** until the person unsubscribes or asks to be removed.
   **Open:** whether entries are also deleted after a fixed time (for example
   12 months after launch).
+- **Audit log:** **Open:** how long it is kept.
 
-## 7. Your rights
+## Your rights (Rights of data subjects)
 
 - **App:** the account can be deleted in the app, which deletes its data.
 - **Shared training:** the player can turn it off in the app at any time,
@@ -167,9 +170,9 @@ The lawyer chooses each legal basis. Purposes:
 - **Sent reports:** in v1 only by deleting the account.
 - **Waiting list:** there are no emails yet, so there is no unsubscribe link
   yet. Until there is, removal is by writing to the contact email
-  (`{{CONTACT_EMAIL}}`); the entry is then deleted.
+  (`info@brain1lab.com`); the entry is then deleted.
 
-## 8. Minors
+## Minors (Minors)
 
 - Players include minors (youth teams). How parental consent is collected
   for the app is **pending** (Q12, with Jan and a lawyer).
@@ -186,8 +189,8 @@ The lawyer chooses each legal basis. Purposes:
 3. The email provider: needed before any waiting-list email, together with a
    confirmation email (double opt-in) and an unsubscribe link.
 4. Parental consent in the app (Q12).
-5. The facts still marked `{{…}}`: the legal entity, address, register and
-   contact email.
+5. The legal entity: Brain 1 lab GmbH, as in its imprint on brain1lab.com
+   (filled in 2026-12-02).
 6. **Super admins and shared data:** the database lets super admins read
    every player's shared training and every sent report and reply, while
    the product decisions (D16, D17) say only the picked psychologist reads
@@ -199,6 +202,7 @@ The lawyer chooses each legal basis. Purposes:
    figures are shown.
 8. Retention of shared training while sharing stays on, and whether a
    player can delete a single sent report.
+9. How long the audit log is kept.
 
 When a decision is made or the product changes, update this brief and the
-`Cover` notes in both languages in the same commit.
+`For review` notes and the policy text in both languages in the same commit.

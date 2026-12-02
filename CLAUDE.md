@@ -193,6 +193,11 @@ docs/PRIVACY_BRIEF.md             the facts the privacy policy must cover, for i
 
 ### Rules
 
+- **The privacy policy is a draft written by Claude** (2026-12-02), at the
+  user's request and as an exception to the next rule. Both pages carry a
+  `.draft` banner; it comes off only after a lawyer has reviewed the text and
+  resolved its `For review` / `Zur Prüfung` notes and `{{OPEN: …}}` /
+  `{{OFFEN: …}}` placeholders.
 - **Claude never writes legal text from scratch.** The pages are skeletons:
   shared header, language switch, `<main>` with the section headings, and
   `{{Paste the text from the generator or lawyer here}}` where the text goes.
