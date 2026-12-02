@@ -13,43 +13,222 @@
   </header>
   <main>
     <h1>Privacy policy</h1>
-    <p class="stand">Last updated: {{DATE}}</p>
+    <p class="stand">Last updated: 2 December 2026</p>
 
-    <h2>1. Controller</h2>
-    <p>{{LEGAL_ENTITY}}, {{LEGAL_ADDRESS}}, {{CONTACT_EMAIL}}</p>
-    <p>{{Paste the text from the generator or lawyer here}}</p>
+    <h2 id="preamble">Preamble</h2>
+    <p>This privacy policy tells you which personal data we process when you use M1ND, for which purposes and to what extent. It covers the M1ND app (iOS and Android), the web panel for clubs and the waiting list on <a href="https://brain1lab.com/m1nd">brain1lab.com/m1nd</a>.</p>
+    <p>M1ND is an app for mental training in sport, starting with football. Clubs buy a license; players join their club with the club's code. The club sees only an anonymous ID, never the name, the email address or the Apple or Google account.</p>
 
-    <h2>2. What data is processed</h2>
-    <!-- Cover: (a) The app: the player's account (email and password, or Sign in with Apple or Google; Apple may give a private relay address), an anonymous ID (ID-XXX-XXX) and the club the player joined with its code; the player's data synced to their account (journal, check-ins, routines, personal plan, game cards, Mental Movie, calm place), which holds health-related data (Art. 9 GDPR); an audit log of account actions without content. The club sees only the anonymous ID. Shared training (off by default, the player turns it on): sessions, moment check-ins and diary ratings, diary notes only with a second switch, stored under the anonymous ID for the psychologists the player picks; super admins can read it; the club's admin sees how many share and totals built from it. Reports the player sends to one psychologist they pick: the text they read first, holding only the sections they ticked, stored with the psychologist's one reply; read by that psychologist and super admins. A report shared as a PDF or CSV through the phone's share sheet is not stored by M1ND. (b) The panel: club staff accounts (email, role, organization). (c) The website waiting list at brain1lab.com/m1nd: email, role (player, parent, coach, club staff, psychologist, other), optional name and club or team, which button was used, consent wording version and time. Full list: docs/PRIVACY_BRIEF.md. -->
-    <p>{{Paste the text from the generator or lawyer here}}</p>
+    <h2>Contents</h2>
+    <ul class="index">
+      <li><a href="#controller">Controller</a></li>
+      <li><a href="#overview">Overview of processing</a></li>
+      <li><a href="#legal-bases">Relevant legal bases</a></li>
+      <li><a href="#security">Security measures</a></li>
+      <li><a href="#recipients">Recipients and transfer of data</a></li>
+      <li><a href="#international">International data transfers</a></li>
+      <li><a href="#retention">Storage and deletion</a></li>
+      <li><a href="#rights">Rights of data subjects</a></li>
+      <li><a href="#hosting">Providing the websites and web hosting</a></li>
+      <li><a href="#account">The app: account and sign-in</a></li>
+      <li><a href="#sync">The app: syncing your data</a></li>
+      <li><a href="#club">The app: joining your club and the anonymous ID</a></li>
+      <li><a href="#sharing">The app: sharing your training with psychologists</a></li>
+      <li><a href="#reports">The app: reports to a psychologist</a></li>
+      <li><a href="#export">The app: sharing a report as a PDF or CSV</a></li>
+      <li><a href="#audit">Audit log and protection against misuse</a></li>
+      <li><a href="#panel">The panel for clubs</a></li>
+      <li><a href="#waiting-list">Waiting list on brain1lab.com/m1nd</a></li>
+      <li><a href="#minors">Minors</a></li>
+      <li><a href="#providers">Service providers</a></li>
+      <li><a href="#changes">Changes and updates</a></li>
+      <li><a href="#definitions">Definitions</a></li>
+    </ul>
 
-    <h2>3. Purposes and legal bases</h2>
-    <!-- Cover: The purpose of each kind of data in section 2 and its legal basis, which the lawyer chooses. Facts: the app and the panel are the service the user signs up for; the synced data includes health-related data (Art. 9 GDPR); the waiting-list form has an unticked consent box to be emailed about M1ND; the audit log and rate limits protect the service; shared training and sent reports are the player's own choice to let a psychologist they pick follow their training and reply, and hold health-related data; the club analysis gives the club's admin totals from the players who share. -->
-    <p>{{Paste the text from the generator or lawyer here}}</p>
+    <h2 id="controller">Controller</h2>
+    <p>Brain 1 lab GmbH<br>
+    Domhofstraße 65<br>
+    D-63263 Neu-Isenburg<br>
+    Germany</p>
+    <p>Represented by: Carolin Leon, Managing Director<br>
+    Email: <a href="mailto:info@brain1lab.com">info@brain1lab.com</a><br>
+    Phone: +49 6102 748817-0</p>
+    <p>Legal notice: <a href="impressum.en.html">impressum.en.html</a></p>
+    <!-- For review: must a data protection officer be appointed (Art. 37 GDPR, § 38 BDSG; health data is processed)? If so, name them here with their contact. -->
 
-    <h2>4. Processors</h2>
-    <!-- Cover: Supabase (database, sign-in and functions; Ireland, EU, eu-west-1), Vercel (brain1lab.com and its sign-up route, the feedback endpoint, the panel), Sign in with Apple, Google sign-in, Apple App Store and Google Play. Later: the email provider for reports, expiry mails and the waiting list (not chosen yet). -->
-    <p>{{Paste the text from the generator or lawyer here}}</p>
+    <h2 id="overview">Overview of processing</h2>
+    <p>The overview below sums up the types of data processed, the people concerned and the purposes. The details are in the sections on the app, the panel and the waiting list.</p>
 
-    <h2>5. International transfers</h2>
-    <!-- Cover: Users in India. Vercel, Apple and Google as US companies. -->
-    <p>{{Paste the text from the generator or lawyer here}}</p>
+    <h3>Types of data processed</h3>
+    <ul>
+      <li>Account data: email address and password, or the identifier of your Sign in with Apple or Google.</li>
+      <li>Pseudonymous identifiers: the anonymous ID (ID-XXX-XXX) and the club you joined.</li>
+      <li>Profile and content data in the app: name or nickname, position, journal, check-ins, routines, personal plan, game cards, Mental Movie and calm place.</li>
+      <li>Health data (Art. 9 GDPR): your activation and mood, journal entries and how exercises worked for you.</li>
+      <li>Shared training data and sent reports, only if you use these features yourself.</li>
+      <li>Club staff accounts: email address, password, role and organization.</li>
+      <li>Waiting-list data: email address, role, optionally name and club or team, details of your consent.</li>
+      <li>Log data: which account action happened and when, without content; our providers' technical access logs.</li>
+    </ul>
+    <p>Not collected: analytics or advertising data, crash reports, device identifiers and location data.</p>
 
-    <h2>6. Retention</h2>
-    <!-- Cover: App data while the account exists, deleted with the account. Waiting list until the person unsubscribes or asks to be removed; a fixed end date is still to be decided (docs/PRIVACY_BRIEF.md). Shared training until the player turns sharing off, which deletes it (turning off notes deletes the notes); sent reports and replies while the account exists; both deleted with the account. -->
-    <p>{{Paste the text from the generator or lawyer here}}</p>
+    <h3>Categories of data subjects</h3>
+    <ul>
+      <li>Players who use the app, including minors in youth teams.</li>
+      <li>Club staff and psychologists who use the panel.</li>
+      <li>People who join the waiting list.</li>
+      <li>Visitors to our websites.</li>
+    </ul>
 
-    <h2>7. Your rights</h2>
-    <!-- Cover: Access, correction, deletion, withdrawal of consent, complaint to a supervisory authority. Deleting the account in the app; being removed from the waiting list by writing to the contact email. Turning shared training off in the app deletes what was shared; a sent report is deleted only with the account in v1. -->
-    <p>{{Paste the text from the generator or lawyer here}}</p>
+    <h3>Purposes of processing</h3>
+    <ul>
+      <li>Providing the app, the panel and their features.</li>
+      <li>Restoring your data on a new phone.</li>
+      <li>Managing club licenses and seats.</li>
+      <li>At your request: sharing your training and sending reports to psychologists you choose.</li>
+      <li>Telling you about M1ND's launch (waiting list).</li>
+      <li>Keeping the service secure and protecting it against misuse.</li>
+    </ul>
 
-    <h2>8. Minors</h2>
-    <!-- Cover: Players include minors (youth teams). Parental consent for the app is pending (Q12); it also sets how sharing and sending a report work for players under 18. Whether the waiting list asks for an age of 16 or more is still open. -->
-    <p>{{Paste the text from the generator or lawyer here}}</p>
+    <h2 id="legal-bases">Relevant legal bases</h2>
+    <p>We process personal data on the basis of the General Data Protection Regulation (GDPR) and, in addition, the German Federal Data Protection Act (BDSG). In detail:</p>
+    <ul>
+      <li><strong>Contract (Art. 6(1)(b) GDPR):</strong> the account, sign-in, joining a club, syncing and the panel are the service you sign up for.</li>
+      <li><strong>Explicit consent (Art. 9(2)(a) GDPR):</strong> processing health data, that is your training and journal data, on our servers, sharing your training and sending reports.</li>
+      <li><strong>Consent (Art. 6(1)(a) GDPR):</strong> the waiting list.</li>
+      <li><strong>Legitimate interests (Art. 6(1)(f) GDPR):</strong> the audit log, rate limits and technical access logs, to run the service securely.</li>
+      <li><strong>Legal obligation (Art. 6(1)(c) GDPR):</strong> where the law requires us to keep data.</li>
+    </ul>
+    <p>You can withdraw any consent at any time with effect for the future (Art. 7(3) GDPR). This does not affect the lawfulness of processing before the withdrawal.</p>
+    <!-- For review: the legal bases are a proposal. Today the app asks no separate explicit consent for the health data in the synced account; if Art. 9(2)(a) applies, the app needs a consent step. For sharing and sending reports, the switch or the send is the person's own action; whether that is enough as explicit consent is to be checked. The same goes for the club analysis (see "Sharing your training"). -->
 
-    <h2>9. Contact</h2>
-    <p>{{CONTACT_EMAIL}}</p>
-    <p>{{Paste the text from the generator or lawyer here}}</p>
+    <h2 id="security">Security measures</h2>
+    <p>We take technical and organisational measures to protect your data (Art. 32 GDPR), in particular:</p>
+    <ul>
+      <li>Encrypted transport (TLS) between the app, the panel, the website and the servers; database encryption by our hosting provider.</li>
+      <li>Access rules in the database: each account reads only its own data; psychologists read only what was shared with or sent to them.</li>
+      <li>Privileged operations run only through server functions; the app and the panel hold only a public key.</li>
+      <li>Club codes are looked up only by their hash; requests are rate-limited and account actions are logged.</li>
+      <li>The club sees only the anonymous ID, never the name, email address or sign-in account.</li>
+    </ul>
+    <p>The app does not encrypt your synced data beyond the transport and database encryption.</p>
+
+    <h2 id="recipients">Recipients and transfer of data</h2>
+    <p>Your data goes only to:</p>
+    <ul>
+      <li><strong>Your club:</strong> your anonymous ID and the fact that you hold one of the license's seats. When players share their training, the club's admin also sees how many share, and totals and averages built from it (see "Sharing your training").</li>
+      <li><strong>The psychologists you choose:</strong> your shared training, or the report you send them.</li>
+      <li><strong>Brain 1 lab's super admins:</strong> Brain 1 lab staff who run the platform. They can read every player's shared training and every sent report and reply.</li>
+      <li><strong>Our service providers</strong> as processors (see "Service providers").</li>
+    </ul>
+    <p>Your synced data (journal, check-ins and the rest) can be read only by your own account and is shown neither to the club nor in the panel.</p>
+    <!-- For review: the super admins' read access goes beyond product decisions D16/D17 (open decision 6 in docs/PRIVACY_BRIEF.md). Either this paragraph stays, or the access is narrowed in the product first and the paragraph changed. -->
+
+    <h2 id="international">International data transfers</h2>
+    <p>M1ND's database is in Ireland (EU). Some providers (Vercel, GitHub, Apple, Google) are companies based in the USA. We base transfers to the USA on the European Commission's adequacy decision for the EU-U.S. Data Privacy Framework where the provider is certified, and otherwise on standard contractual clauses (Art. 46(2)(c) GDPR).</p>
+    <p>M1ND is also offered in India. Your data is still stored in the EU; when you use the app in India, it travels between your phone and our servers in the EU.</p>
+    <!-- For review: confirm the DPF certification of Vercel, GitHub, Apple and Google before publishing. Use from India: whether Indian law (DPDP Act 2023) needs additional notices. -->
+
+    <h2 id="retention">Storage and deletion</h2>
+    <p>We keep data only as long as its purpose needs it and then delete it, unless the law requires us to keep it.</p>
+    <ul>
+      <li><strong>Account and app data:</strong> while your account exists. When you delete your account in the app, the account and its synced data are deleted.</li>
+      <li><strong>Shared training:</strong> until you turn sharing off, which deletes everything shared. If you turn off only the journal notes, the notes are deleted. At the latest with the account. {{OPEN: whether older rows are also deleted after a fixed time while sharing stays on}}</li>
+      <li><strong>Sent reports and replies:</strong> while your account exists, and until the psychologist the report went to is removed from M1ND.</li>
+      <li><strong>Waiting list:</strong> until you unsubscribe or ask to be removed. {{OPEN: a fixed deletion period, e.g. 12 months after launch}}</li>
+      <li><strong>Club staff accounts:</strong> while the access exists.</li>
+      <li><strong>Audit log:</strong> {{OPEN: retention period}}</li>
+    </ul>
+
+    <h2 id="rights">Rights of data subjects</h2>
+    <p>Under the GDPR you have the right to:</p>
+    <ul>
+      <li>access your data (Art. 15 GDPR);</li>
+      <li>have incorrect data corrected (Art. 16 GDPR);</li>
+      <li>erasure (Art. 17 GDPR) and restriction of processing (Art. 18 GDPR);</li>
+      <li>data portability (Art. 20 GDPR);</li>
+      <li>object to processing based on legitimate interests (Art. 21 GDPR);</li>
+      <li>withdraw consent with effect for the future (Art. 7(3) GDPR);</li>
+      <li>lodge a complaint with a supervisory authority (Art. 77 GDPR). Ours is the Hessian Commissioner for Data Protection and Freedom of Information (Der Hessische Beauftragte für Datenschutz und Informationsfreiheit), Gustav-Stresemann-Ring 1, 65189 Wiesbaden, Germany.</li>
+    </ul>
+    <p>You can do much of this in the app: delete your account, reset your data with "Start from zero", turn sharing off or turn off only the journal notes. A sent report can currently be deleted only together with your account. For anything else, and to be removed from the waiting list, write to <a href="mailto:info@brain1lab.com">info@brain1lab.com</a>.</p>
+    <!-- For review: confirm the supervisory authority's address before publishing. -->
+
+    <h2 id="hosting">Providing the websites and web hosting</h2>
+    <p>The website brain1lab.com/m1nd and the panel are hosted by Vercel, these legal pages by GitHub Pages. When you open them, the providers process technically necessary data such as IP address, time, the page opened and browser details in their access logs, to deliver the pages and protect them against attacks (Art. 6(1)(f) GDPR).</p>
+    <p>For your visit to the rest of brain1lab.com, such as cookies and consent on the website, <a href="https://brain1lab.com/privacy-policy/en">Brain 1 lab's privacy policy</a> applies.</p>
+
+    <h2 id="account">The app: account and sign-in</h2>
+    <p>So that your data can be restored on a new phone, you sign in to the app with an email address and password, with Apple or with Google. We process your email address and password (stored only as a hash), or the identifier Apple or Google sends us. Apple may give us a private relay address instead of your real email address. To reset your password, you receive an email with a link.</p>
+    <p>When you sign in with Apple or Google, their privacy terms also apply. When you delete your account and Apple is one of your sign-in methods, we revoke the connection to Apple.</p>
+    <p>In the app you also enter a name or nickname, your position and your ready zone. They shape the app for you and are not visible to the club.</p>
+
+    <h2 id="sync">The app: syncing your data</h2>
+    <p>What you create in the app is stored on your phone and synced with your account: journal, check-ins (energy readings), routines, personal plan, game cards, Mental Movie and calm place. The server holds one copy per account, which only your account can read. This data includes health data.</p>
+    <p>When you sign out, your data is first saved to your account and then removed from the phone. "Start from zero" deletes the data on the phone and in your account; the account and the club stay.</p>
+
+    <h2 id="club">The app: joining your club and the anonymous ID</h2>
+    <p>You join your club with its code, QR code or link. Your account gets an anonymous ID (ID-XXX-XXX) and takes one of the club license's seats. The club sees only this ID. We can link the ID to your account, so legally it is a pseudonym, not anonymous data.</p>
+    <p>When you leave the club or delete your account, the seat is freed.</p>
+
+    <h2 id="sharing">The app: sharing your training with psychologists</h2>
+    <p>You can share your training with psychologists of your club whom you choose yourself. Sharing is off until you turn it on. While it is on, the app sends:</p>
+    <ul>
+      <li>sessions: the tool, its mode, where it was started, activation before and after (1–10), whether it helped, the time and the duration;</li>
+      <li>moment check-ins: the moment, energy before and after (1–10) and whether a routine was used;</li>
+      <li>journal ratings: match or training, activation, how you played (1–5) and mood (1–5);</li>
+      <li>journal notes (your own words) only if you turn on a second switch for them.</li>
+    </ul>
+    <p>The data is stored under your anonymous ID, together with when sharing started and when the app last sent something. It is health data.</p>
+    <p>It can be read by the psychologists you chose and by Brain 1 lab's super admins. The club's admin sees how many players share and a club analysis: totals and averages built from the shared data of everyone who shares, for 7, 30 or 90 days, never single entries or names. When only a few people share, these figures may point to a single person.</p>
+    <p>When you turn sharing off, it stops and everything shared is deleted. When you leave the club, its psychologists are removed from your choice; if no one is left, sharing stops.</p>
+    <!-- For review: the club analysis goes beyond D16 ("the admin sees only how many share") (open decision 7 in docs/PRIVACY_BRIEF.md): whether it stays, and from how many sharing players figures are shown. -->
+
+    <h2 id="reports">The app: reports to a psychologist</h2>
+    <p>You can send a report on your training to a psychologist you choose. You pick the sections and the period (journal notes are off by default) and read the exact text before you send it. The report carries your anonymous ID and the period, never your name or email address.</p>
+    <p>We store the text, who it went to and when. The psychologist can reply once (up to 2,000 characters); you read the reply in the app, and we store when you first saw it. Only the psychologist it went to and Brain 1 lab's super admins can read the report, not the club's admin and not other psychologists. Reports include health data. Sending works independently of sharing your training.</p>
+
+    <h2 id="export">The app: sharing a report as a PDF or CSV</h2>
+    <p>You can also share your report as a PDF or CSV file. The file is made on your phone from the sections you chose and handed to your phone's share sheet; you pick where it goes (for example email, a messenger or AirDrop). M1ND stores nothing and sends nothing to a server for this. The terms of the app you pick apply to what happens next.</p>
+
+    <h2 id="audit">Audit log and protection against misuse</h2>
+    <p>We log which account action happened and when, for example joining a club, turning sharing on or off, sending a report or deleting an account, without content. The log also serves to limit the number of requests and to detect misuse (Art. 6(1)(f) GDPR).</p>
+
+    <h2 id="panel">The panel for clubs</h2>
+    <p>Club staff and psychologists use a web panel. For it we process the email address, password (stored only as a hash), role (super admin, solo psychologist, organization admin or organization psychologist) and organization. Access is granted by invitation; to reset your password, you receive an email with a link.</p>
+
+    <h2 id="waiting-list">Waiting list on brain1lab.com/m1nd</h2>
+    <p>The "Sign up" buttons on brain1lab.com/m1nd let you join the waiting list. We process your email address and role (player, parent, coach, club staff, psychologist or other), optionally your name and your club or team, plus which button you used, the version of the consent wording and the time of your consent. Signing up again with the same email address updates the existing entry. A hidden field keeps out automated sign-ups. The sign-up itself stores no IP address.</p>
+    <p>The purpose is to tell you about M1ND's launch and to answer clubs that ask for information. The basis is your consent through the unticked box in the form (Art. 6(1)(a) GDPR). We send no emails yet; before we do, we will name the email provider here and add a confirmation of your sign-up (double opt-in) and an unsubscribe link. Until then, we remove you when you email <a href="mailto:info@brain1lab.com">info@brain1lab.com</a>.</p>
+
+    <h2 id="minors">Minors</h2>
+    <p>M1ND is also used by minors in youth teams. {{OPEN: how parental consent is obtained for players under 16 (Art. 8 GDPR), and what applies to sharing and reports for players under 18}}</p>
+    <p>The waiting list asks no age today; "parent" is one of the roles. {{OPEN: whether the waiting list asks for a minimum age of 16}}</p>
+
+    <h2 id="providers">Service providers</h2>
+    <p>We use the following service providers as processors (Art. 28 GDPR) or providers:</p>
+    <ul>
+      <li><strong>Supabase</strong> (Supabase Inc., USA; data centre in Ireland, EU): database, sign-in and server functions for accounts, synced data, shared training, reports, panel accounts, the audit log and the waiting list; sending the password-reset emails. <a href="https://supabase.com/privacy">Privacy policy</a></li>
+      <li><strong>Vercel</strong> (Vercel Inc., USA): hosting brain1lab.com with the waiting-list form, and the panel. <a href="https://vercel.com/legal/privacy-policy">Privacy policy</a></li>
+      <li><strong>GitHub</strong> (GitHub Inc., USA): hosting these legal pages on GitHub Pages. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacy policy</a></li>
+      <li><strong>Apple</strong> (Apple Inc., USA; in the EU Apple Distribution International Ltd., Ireland): Sign in with Apple and distribution through the App Store. <a href="https://www.apple.com/legal/privacy/">Privacy policy</a></li>
+      <li><strong>Google</strong> (Google LLC, USA; in the EU Google Ireland Ltd.): Google sign-in and distribution through Google Play. <a href="https://policies.google.com/privacy?hl=en">Privacy policy</a></li>
+    </ul>
+    <p>When you download the app from the App Store or Google Play, Apple or Google process data under their own responsibility.</p>
+    <!-- For review: conclude or confirm data processing agreements (DPAs) with Supabase, Vercel and GitHub. Whether Apple and Google count as processors or as controllers in their own right for sign-in. Whether password resets go through Supabase's built-in mail sending or a custom SMTP provider. -->
+
+    <h2 id="changes">Changes and updates</h2>
+    <p>We update this privacy policy when M1ND or the law changes, before any new processing starts. If a change needs your consent, we ask for it first. The current version on this page applies. The German version is binding.</p>
+
+    <h2 id="definitions">Definitions</h2>
+    <ul>
+      <li><strong>Personal data:</strong> any information relating to an identified or identifiable natural person (Art. 4(1) GDPR).</li>
+      <li><strong>Health data:</strong> personal data related to a person's physical or mental health (Art. 4(15) GDPR), such as mood, tension or activation.</li>
+      <li><strong>Pseudonymisation:</strong> processing data so that it can no longer be linked to a person without additional information kept separately (Art. 4(5) GDPR). M1ND's anonymous ID is such a pseudonym.</li>
+      <li><strong>Processing:</strong> any operation on personal data, such as collecting, storing, transferring or deleting it (Art. 4(2) GDPR).</li>
+      <li><strong>Controller:</strong> whoever decides on the purposes and means of processing (Art. 4(7) GDPR); for M1ND, Brain 1 lab GmbH.</li>
+      <li><strong>Processor:</strong> whoever processes personal data on behalf of the controller (Art. 4(8) GDPR).</li>
+    </ul>
   </main>
 </body>
 </html>
