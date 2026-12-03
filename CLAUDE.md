@@ -6,11 +6,13 @@ before every session; it governs every change.
 ## What this is
 
 M1ND is a mental-performance app for athletes, starting with football. Teams
-and clubs buy a license; players unlock the app with their team's access code
-and use guided tools (breathing, relaxation, imagery, focus, self-talk), a
-journal and a pre-match plan. Personal data stays on the phone; the backend
-only manages licenses and anonymous usage statistics. This repo holds the
-Impressum, privacy policy and terms of use, published on GitHub Pages.
+and clubs buy a license; players sign in with Apple, Google or email, join
+their club with its access code and use guided tools (breathing, relaxation,
+imagery, focus, self-talk), a journal and a pre-match plan. Each player's data
+is synced to their account on Supabase (Ireland), so it comes back on a new
+phone; the club sees only an anonymous ID. The website `brain1lab.com/m1nd`
+runs a waiting list. This repo holds the Impressum, privacy policy and terms
+of use, published on GitHub Pages.
 
 Sibling repositories, checked out side by side:
 
@@ -185,19 +187,29 @@ impressum.de.html                 impressum.en.html
 datenschutzerklaerung.de.html     datenschutzerklaerung.en.html
 nutzungsbedingungen.de.html       nutzungsbedingungen.en.html
 style.css
+docs/PRIVACY_BRIEF.md             the facts the privacy policy must cover, for its writer
 .nojekyll                         Pages serves the files exactly as committed
 ```
 
 ### Rules
 
+- **The privacy policy is a draft written by Claude** (2026-12-02), at the
+  user's request and as an exception to the next rule. Both pages carry a
+  `.draft` banner; it comes off only after a lawyer has reviewed the text and
+  resolved its `For review` / `Zur Prüfung` notes and `{{OPEN: …}}` /
+  `{{OFFEN: …}}` placeholders.
 - **Claude never writes legal text from scratch.** The pages are skeletons:
   shared header, language switch, `<main>` with the section headings, and
   `{{Paste the text from the generator or lawyer here}}` where the text goes.
   The user generates the text (e.g. Datenschutz-Generator.de for the privacy
   policy, eRecht24 for the Impressum) or has a lawyer write it. Claude fills
   in only facts the user gives.
-- The `<!-- Cover: … -->` comments in the privacy policy list what that
-  section must cover for M1ND; remove them once the text is in.
+- The `<!-- Cover: … -->` comments in the privacy policy (`Abdecken` in
+  German) list what that section must cover for M1ND; remove them once the
+  text is in. `docs/PRIVACY_BRIEF.md` holds the full facts and the open
+  decisions: the app's accounts and synced data, the panel's staff accounts
+  and the website's waiting list. A product change updates the brief and the
+  notes in both languages in the same commit.
 - **Keep both languages in step.** A sentence changed in one language changes
   in the other in the same commit, and the sections stay in the same order.
 - Update "Stand" / "Last updated" in both privacy-policy files whenever their
