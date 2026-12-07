@@ -62,6 +62,8 @@ describes them as they will ship.
       whether a routine was used;
     - **diary ratings:** match or training, activation, how they played
       (1–5) and mood (1–5);
+    - **daily check-ins:** energy (1–10), sleep (1–10), mood (1–5) and the
+      time; the check-in's own words only with the notes switch below;
     - **diary notes** (the words the player wrote) only with a second
       switch, also off by default, with its own confirmation.
   - It is stored on Supabase under the anonymous ID, with when sharing
@@ -80,6 +82,23 @@ describes them as they will ship.
       says so.
   - Leaving a club removes that club's psychologists from the player's
     picks; with no one left, sharing stops.
+- **Daily check-in shared with the club (D20, decided 2026-12-07)**, off
+  until the player turns it on and confirms its own sheet (a separate
+  consent, `share_club`, recorded with the wording version):
+  - What goes: each daily check-in's energy (1–10), sleep (1–10) and mood
+    (1–5) and its time, from when the player turned it on; never the
+    check-in's note, never anything from before.
+  - Stored on Supabase under the anonymous ID, in the same table as the
+    daily check-ins shared with psychologists. Health-related data
+    (Art. 9 GDPR).
+  - **Who reads it:** the club's admin, player by player by anonymous ID
+    (never the name or email), only while the club's license is valid,
+    through a server function that logs each look in the audit log; and
+    Brain 1 lab's super admins (decision 6). It works without the
+    shared-training switch, and psychologists do not see it through this
+    switch.
+  - Turning it off, leaving the club or Start from zero deletes it, unless
+    a psychologist the player shares with still receives it.
 - **Reports sent to a psychologist (D17):**
   - The player ticks the sections and the period (diary notes off by
     default), reads the exact text in the app, picks one psychologist and
@@ -102,7 +121,8 @@ describes them as they will ship.
   to an address they type. It passes through and is not stored. Not live
   yet: it needs the email provider.
 - **Start from zero** deletes all the player's data: on the phone, the
-  synced copy, the shared training (sharing is turned off) and the sent
+  synced copy, the shared training (sharing is turned off), the daily
+  check-ins shared with the club (that switch is turned off) and the sent
   reports with their replies, also for the psychologist. The account, the
   club membership and the consent to syncing stay.
 - **Not collected:** no analytics, no advertising, no crash reporting, no
@@ -161,6 +181,9 @@ names:
   to let the psychologist they pick follow their training and answer them,
   and the club analysis built from shared training (explicit consent,
   Art. 9(2)(a), each asked separately).
+- **Daily check-in shared with the club (D20):** the player's own choice to
+  let their club's admin see how they check in each day (explicit consent,
+  Art. 9(2)(a), asked separately from the others).
 - **Waiting list:** emailing people about M1ND's launch and answering clubs
   that ask for information (consent, Art. 6(1)(a)).
 - **Audit log, rate limits and technical logs:** protecting the service
@@ -197,6 +220,10 @@ Both plans are still to be confirmed in the dashboards (see Still open).
   zero, which deletes everything shared; turning diary notes off deletes the
   notes. No time-based deletion while sharing stays on. Deleted with the
   account.
+- **Daily check-ins shared with the club:** until the player turns it off,
+  leaves the club or uses Start from zero (unless a psychologist still
+  receives them). No time-based deletion while it stays on. Deleted with
+  the account.
 - **Sent reports and replies:** until Start from zero or the account is
   deleted. Also deleted when the psychologist it went to is removed from
   M1ND. There is no way to delete a single sent report.
@@ -260,6 +287,11 @@ Made with the client (2026-12-03), and no longer open:
     replies. The account, the club membership and the sync consent stay.
 11. **Technical logs:** Vercel 1 day (Pro, no Observability Plus), Supabase
     7 days (Pro).
+12. **The daily check-in shared with the club (D20, 2026-12-07):** a player
+    may let their club's admin see their daily check-in (energy, sleep and
+    mood, never the note) by anonymous ID, with its own switch and consent.
+    The policy text for it is written by the lawyer; until then the app
+    ships with it switched off.
 
 ## Still open
 
