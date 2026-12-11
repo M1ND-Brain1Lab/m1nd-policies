@@ -132,6 +132,10 @@ describes them as they will ship.
 
 - **Staff accounts:** email, password, role (super admin, solo psychologist,
   organization admin, organization psychologist) and organization.
+- **Staff terms:** when a staff member accepts the terms of use for staff
+  (before publishing club techniques), the panel records who accepted which
+  version and when. Club techniques themselves (exercise texts and timings)
+  hold no personal data; the terms forbid putting any in them.
 - **Super admins** during the beta are members of the M1ND development team
   at Brain 1 lab's office in Neu-Isenburg, who need the access for support
   (decision 6). A super admin can delete a single player's account and all

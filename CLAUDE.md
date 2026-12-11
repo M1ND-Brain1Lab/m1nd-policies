@@ -186,6 +186,7 @@ index.html                        links to every document in both languages
 impressum.de.html                 impressum.en.html
 datenschutzerklaerung.de.html     datenschutzerklaerung.en.html
 nutzungsbedingungen.de.html       nutzungsbedingungen.en.html
+nutzungsbedingungen-panel.de.html nutzungsbedingungen-panel.en.html   the staff's terms (the panel)
 style.css
 docs/PRIVACY_BRIEF.md             the facts the privacy policy must cover, for its writer
 .nojekyll                         Pages serves the files exactly as committed
@@ -198,6 +199,13 @@ docs/PRIVACY_BRIEF.md             the facts the privacy policy must cover, for i
   `.draft` banner; it comes off only after a lawyer has reviewed the text and
   resolved its `For review` / `Zur Prüfung` notes and `{{OPEN: …}}` /
   `{{OFFEN: …}}` placeholders.
+- **The terms of use for staff are a draft written by Claude** (2026-12-11),
+  at the user's request and as the same exception: the panel's staff accept
+  them before they publish club techniques (decision D22 in `m1nd`). Both
+  pages carry the `.draft` banner, `For review` / `Zur Prüfung` notes and
+  `{{OPEN: …}}` / `{{OFFEN: …}}` placeholders (the liability section is
+  left to the lawyer). The version line ("Version 2026-12-11") is the
+  version staff accept; changing the text changes it, and `m1nd` asks again.
 - **Claude never writes legal text from scratch.** The pages are skeletons:
   shared header, language switch, `<main>` with the section headings, and
   `{{Paste the text from the generator or lawyer here}}` where the text goes.
